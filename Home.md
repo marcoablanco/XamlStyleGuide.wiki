@@ -19,11 +19,11 @@ No hay tales indicaciones explicitas para el XAML en los GitHubs oficiales de **
 
 En el GitHub oficial de **Xamarin.Forms** se limita a seguirlas con 3 excepciones que explican aquí: [Coding style en Xamarin.Forms](https://github.com/xamarin/Xamarin.Forms#coding-style).
 
-![Captura del estilo de código de Xamarin.Forms](./Media/XFcodingstyle.png "Captura del estilo de código de Xamarin.Forms.")
+![Captura del estilo de código de Xamarin.Forms](https://user-images.githubusercontent.com/10408239/183343188-a9427f3b-ce82-4c0b-a532-aabd2f877092.png)
 
 En [el caso de Maui](https://github.com/dotnet/maui/blob/main/.github/CONTRIBUTING.md#what-to-work-on), es aún más reducido y lo han limitado a las dos primeras excepciones que se explican en el Xamarin.Forms.
 
-![Captura del estilo de código de Maui](./Media/mauicodingstyle.png "Captura del estilo de código de Maui.")
+![Captura del estilo de código de Maui](https://user-images.githubusercontent.com/10408239/183343089-198ea1b7-b8d1-4fd7-a4fc-d9e9d39a3668.png)
 
 De las tres mostradas, la primera de ellas es ya común con XAML, ya que no se suele añadir [`x:FieldModifier="Private"`](https://docs.microsoft.com/es-es/dotnet/maui/xaml/field-modifiers) en nuestros controles, pero las otras dos indicadas para **Xamarin.Forms** las adoptaremos y explicaremos en nuestra guía de estilo.
 
