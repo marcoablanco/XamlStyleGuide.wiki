@@ -45,7 +45,7 @@ Vamos a agrupar las propiedades en tipos y usaremos esos mismos tipos para saber
 
 Ejemplo:
 ```XAML
-<Label x:Name="LblName" AutomationId="{Static r:Text.DescriptionFieldName}"
+<Label x:Name="LblName" AutomationId="LblName"
        Text="{Static r:Text.FieldName}" FontSize="Body"
        BackgroundColor="Green"
        TranslateX="15" HorizontalOption="Center" />
