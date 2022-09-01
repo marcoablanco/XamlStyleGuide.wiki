@@ -66,7 +66,14 @@ En este ejemplo, dado que *Opacity* e *IsEnabled* tienen demasiada longitud debi
 
 ## Orden
 1. ### Argumentos, diccionarios y propiedades
-3. ### Organización de las propiedades dentro del control.
+Lo primero que debemos colocar dentro de la definición del control son las propiedades intrínsecas expandidas del control, así como aquellas que son heredadas de un padre, dejando las más comunes (*.Content*, *.Children*, *.ItemTemplate*, etc...) para las últimas. De esta forma si un nuevo desarrollador quiere visualizar el contenido, antes verá que hay ciertas condiciones especiales.
+
+Por ejemplo, en un *ContentPage*, si alguien desea ver el contenido, antes vería que ese contenido no tendrá *barra de navegación* en el diseño de la pantalla.
+
+```XAML
+```
+
+2. ### Organización de las propiedades dentro del control.
    1. #### Identificadores.
    2. #### Estilos.
    3. #### Propiedades del padre.
