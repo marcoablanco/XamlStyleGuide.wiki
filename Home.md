@@ -68,9 +68,19 @@ En este ejemplo, dado que *Opacity* e *IsEnabled* tienen demasiada longitud debi
 1. ### Argumentos, diccionarios y propiedades
 Lo primero que debemos colocar dentro de la definición del control son las propiedades intrínsecas expandidas del control, así como aquellas que son heredadas de un padre, dejando las más comunes (*.Content*, *.Children*, *.ItemTemplate*, etc...) para las últimas. De esta forma si un nuevo desarrollador quiere visualizar el contenido, antes verá que hay ciertas condiciones especiales.
 
-Por ejemplo, en un *ContentPage*, si alguien desea ver el contenido, antes vería que ese contenido no tendrá *barra de navegación* en el diseño de la pantalla.
+Por ejemplo, en un *ContentPage*, si alguien desea ver el contenido, antes vería que ese contenido tiene ciertos *triggers* que pueden afectar al diseño, antes de ver el contenido del diseño de la pantalla.
 
 ```XAML
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+	     xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+	     x:Class="MyProject.App.Features.Dashboard.DashboardPage">
+	<ContentPage.Triggers>
+		...
+	</ContentPage.Triggers>
+	<ContentPage.Content>
+		...
+	</ContentPage.Content>
+</ContentPage>
 ```
 
 2. ### Organización de las propiedades dentro del control.
