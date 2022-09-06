@@ -85,12 +85,26 @@ Por ejemplo, en un *ContentPage*, si alguien desea ver el contenido, antes verí
 
 2. ### Organización de las propiedades dentro del control.
    1. #### Identificadores.
+WIP.
+
    2. #### Estilos.
+WIP.
+
    3. #### Propiedades del padre.
+WIP.
+
    4. #### Propiedades propias del control.
+WIP.
+
    5. #### Propiedades comunes.
+WIP.
+
    6. #### Diseño del control.
+WIP.
+
    7. #### Posición del control.
+WIP.
+
 
 ## Nada está escrito en piedra pero ten sentido común.
 
@@ -101,12 +115,24 @@ Hasta el día de hoy, todas y cada una de las reglas, guías de estilo o estilos
 Con esto no quiero decir que puedas obviar las reglas sin razón ni motivo. Pondremos aquí algunos ejemplos de algunas variantes básicas que podría tomar la guía para no ser tan estricta. Aquí dependerá de vuestro equipo decidir si se quieren aplicar estas excepciones o no.
 
 # Variantes de la guía de estilo.
+WIP.
+
 ## Regla de los saltos de linea.
+WIP.
+
 ## Regla de la organización de propiedades.
+WIP.
+
 - ### Padre antes que el hijo.
+WIP.
+
 - ### Posición pesa más que padre.
+WIP.
+
 
 
 
 # Conclusión
+WIP.
+
 
