@@ -52,7 +52,7 @@ Ejemplo:
 ```
 En este ejemplo vemos como en la primera línea hemos colocado cualquier propiedad que nos pueda ayudar a identificar el control (x:Key, x:Name, etc...), en la segunda línea propiedades más o menos exclusivas del control (Texto, fuente, tamaño de letra, etc...), en la tercera línea propiedades más o menos comunes al resto de controles que pueda haber en nuestro documento (Color de fondo, opacidad, etc...) y en último lugar, todo lo referente a la posición.
 
-3. ### Longitud de linea.
+2. ### Longitud de linea.
 El *Coding Style* de **Xamarin.Forms** establece que la longitud de línea debe limitarse a 120 lo máximo posible. En ocasiones en las que nos saltemos demasiado ese límite por el número de propiedades del mismo tipo o la longitud de las mismas, podremos usar dos o más líneas para ello.
 
 Ejemplo:
