@@ -84,11 +84,23 @@ Por ejemplo, en un *ContentPage*, si alguien desea ver el contenido, antes verí
 ```
 
 2. ### Organización de las propiedades dentro del control.
+
+
    1. #### Identificadores.
-WIP.
+Son las propiedades que nos ayudan a identificar el control. Las ponemos en primer lugar para poder identificar rápidamentel control y su funcionalidad. 
+
+Ejemplos: `x:Name`, `x:Key`, `AutomationId`, etc...
 
    2. #### Estilos.
-WIP.
+En segundo lugar ponemos el estilo del control, por el mismo motivo que poníamos los argumentos y diccionarios en primer lugar. Al ver que un control tiene un estilo asignado, sabemos que además de las propiedades que pudiéramos ver a continuación, puede tener otras ocultas en el estilo.
+
+También esta propiedad puede ayudarnos a darnos una idea general del control identificando su tipo por su estilo incluso aunque no tuviera identificadores. Por ejemplo: Un `label` con el `Style` asingado `LabelHeaderStyle` nos indicaría que es una etiqueta destacada en la pantalla.
+
+Ejemplos: `Style`, `StyleClass`
+```XAML
+<Label Style="{StaticResource LabelHeaderStyle}"
+       ... />
+```
 
    3. #### Propiedades del padre.
 WIP.
