@@ -91,6 +91,7 @@ Son las propiedades que nos ayudan a identificar el control. Las ponemos en prim
 
 Ejemplos: `x:Name`, `x:Key`, `AutomationId`, etc...
 
+
    2. #### Estilos.
 En segundo lugar ponemos el estilo del control, por el mismo motivo que poníamos los argumentos y diccionarios en primer lugar. Al ver que un control tiene un estilo asignado, sabemos que además de las propiedades que pudiéramos ver a continuación, puede tener otras ocultas en el estilo.
 
