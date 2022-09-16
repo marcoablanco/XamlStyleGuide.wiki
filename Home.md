@@ -158,7 +158,8 @@ Ejemplo:
        Grid.Row="1" Grid.ColumnSpan="2"
        Text="{Static r:Text.FieldName}" TextColor="{StaticResource RedColor}" BackgroundColor="Green"
        FontAttributes="Bold" FontSize="Body" HorizontalTextOption="Center"
-       TranslateX="25" />
+       TranslateX="25" WidthRequest="250"
+       HorizontalOptions="EndAndExpand" VerticalOptions="Center" />
 ```
 
 
@@ -168,27 +169,37 @@ Hasta el día de hoy, todas y cada una de las reglas, guías de estilo o estilos
 
 > Hasta la regla del código limpio y legible puedes saltártela cuando le haces un **minify** a un fichero o si **ofuscas** el código justo antes de compilarlo.
 
-Con esto no quiero decir que puedas obviar las reglas sin razón ni motivo. Pondremos aquí algunos ejemplos de algunas variantes básicas que podría tomar la guía para no ser tan estricta. Aquí dependerá de vuestro equipo decidir si se quieren aplicar estas excepciones o no.
+Con esto no quiero decir que puedas obviar las reglas sin razón ni motivo, sino bajo justificación. **La idea principal de esta guía de estilo es facilitar la lectura del XAML**, no imponer reglas estrictas.
+
+También debemos tener en cuenta que en esta guía se confía en el juicio del programador. Hay propiedades, como `Margin` o `HeightRequest` que podrían considerarse parte de las propiedades de diseño o de las de posición. Está en el juicio del programador colocarla dónde mejor encaje en cada situación sin que dificulte su lectura.
+
+Ejemplos:
+```XAML
+<Label Text="{Static r:Text.FieldName}" TextColor="{StaticResource RedColor}" BackgroundColor="Green"
+       Margin="15,25,15,0" Padding="5,10" TranslateX="25"
+       HorizontalOptions="EndAndExpand" VerticalOptions="Center" />
+```
+```XAML
+<Label Text="{Static r:Text.FieldName}" TextColor="{StaticResource RedColor}" BackgroundColor="Green"
+       Margin="15,25,15,0" VerticalOptions="Center" />
+```
 
 # Variantes de la guía de estilo.
-WIP.
 
 ## Regla de los saltos de linea.
-WIP.
+En algunos equipos puede resultar extraño líneas de distinta longitud si no están acostumbrados a ello, por lo que **respetando el orden**, se podría eliminar el salto de línea por categoría y [mantener únicamente el de Xamarin.Forms](#guías-oficiales).
 
-## Regla de la organización de propiedades.
-WIP.
-
-- ### Padre antes que el hijo.
-WIP.
-
-- ### Posición pesa más que padre.
-WIP.
-
-
-
-
-# Conclusión
-WIP.
-
-
+Ejemplos:
+```XAML
+<Label x:Name="LblName" Grid.Row="1" Grid.ColumnSpan="2" Text="{Static r:Text.FieldName}"
+       TextColor="{StaticResource RedColor}" BackgroundColor="Green" FontAttributes="Bold"
+       FontSize="Body" HorizontalTextOption="Center" TranslateX="25" WidthRequest="250"
+       HorizontalOptions="EndAndExpand" VerticalOptions="Center" />
+```
+```XAML
+<Label x:Name="LblName" Grid.Row="1" Text="{Static r:Text.FieldName}"
+       HorizontalOptions="EndAndExpand" VerticalOptions="Center" />
+```
+```XAML
+<Frame Grid.Row="1" BackgroundColor="Green" CornerRadious="25" HeightRequest="50" />
+```
