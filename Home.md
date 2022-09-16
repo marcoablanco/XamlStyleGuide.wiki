@@ -85,6 +85,7 @@ Por ejemplo, en un *ContentPage*, si alguien desea ver el contenido, antes verí
 
 2. ### Organización de las propiedades dentro del control.
 
+Organización de las distintas propiedades por líneas.
 
    1. #### Identificadores.
 Son las propiedades que nos ayudan a identificar el control. Las ponemos en primer lugar para poder identificar rápidamentel control y su funcionalidad. 
@@ -103,20 +104,62 @@ Ejemplos: `Style`, `StyleClass`
        ... />
 ```
 
+`Style` pierde su ayuda para identificar cuando ya el control tiene su primera propiedad que la identifique, por lo que lo ideal es añadirlo en la primera línea **después** de la propiedad identificadora.
+Ejemplos:
+```XAML
+<Label x:Key="LblTitleSection" Style="{StaticResource LabelHeaderStyle}"
+       ... />
+```
+```XAML
+<Label AutomationId="LabelTitleSection" Style="{StaticResource LabelHeaderStyle}"
+       ... />
+```
+
    3. #### Propiedades del padre.
-WIP.
+Después de la identificación, añadimos las propiedades que nos vengan impuestas de un control superior. Por ejemplo:
+
+```XAML
+<Label x:Key="LblTitleSection" Style="{StaticResource LabelHeaderStyle}"
+       Grid.Row="1" Grid.ColumnSpan="2"
+       ... />
+```
 
    4. #### Propiedades propias del control.
-WIP.
+En la parte central del control añadimos el resto de propiedades que no sean de posición. Aunque aquí es donde quedará la parte más "desorganizada", por lo que intentemos seguir un patrón de relación, poniendo propiedades relacionadas o con nombres similar juntas.
 
-   5. #### Propiedades comunes.
-WIP.
+Ejemplo:
+```XAML
+<Label x:Name="LblName" AutomationId="LblName" Style="{StaticResource LabelDefaultStyle}"
+       Grid.Row="1" Grid.ColumnSpan="2"
+       Text="{Static r:Text.FieldName}" TextColor="{StaticResource RedColor}" BackgroundColor="Green"
+       FontAttributes="Bold" FontSize="Body" HorizontalTextOption="Center"
+       ... />
+```
+En este ejemplo podemos ver que agrupamos en la línea 3 y 4 las propiedades comunes, y entre ellas, agrupamos las propiedades `Text...` y `Font...` en la misma línea. Además, hemos podido colocar las propiedades referentes al color juntas también.
 
-   6. #### Diseño del control.
-WIP.
+   5. #### Diseño del control.
+Aunque son propiedades que bien podrían agruparse junto a las del punto 4, si agrupamos las propiedades que afecten al diseño, bordes, etc... nos será más fácil localizarlas el día que necesitemos un cambio de diseño
 
-   7. #### Posición del control.
-WIP.
+
+Ejemplo:
+```XAML
+<Frame Grid.Row="1"
+       BackgroundColor="Green"
+       CornerRadious="25" HeightRequest="50"
+       ... />
+```
+
+   6. #### Posición del control.
+Al final del control colocaremos las propiedades referentes a la posición del control.
+
+Ejemplo:
+```XAML
+<Label x:Name="LblName" AutomationId="LblName" Style="{StaticResource LabelDefaultStyle}"
+       Grid.Row="1" Grid.ColumnSpan="2"
+       Text="{Static r:Text.FieldName}" TextColor="{StaticResource RedColor}" BackgroundColor="Green"
+       FontAttributes="Bold" FontSize="Body" HorizontalTextOption="Center"
+       TranslateX="25" />
+```
 
 
 ## Nada está escrito en piedra pero ten sentido común.
