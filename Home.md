@@ -186,6 +186,8 @@ Ejemplos:
 
 # Variantes de la guía de estilo.
 
+Diferentes variantes propuestas.
+
 ## Regla de los saltos de linea.
 En algunos equipos puede resultar extraño líneas de distinta longitud si no están acostumbrados a ello, por lo que **respetando el orden**, se podría eliminar el salto de línea por categoría y [mantener únicamente el de Xamarin.Forms](#guías-oficiales).
 
