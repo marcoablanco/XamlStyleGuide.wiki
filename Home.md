@@ -1,1 +1,1 @@
-Para visualizar la guía de estilo de XAML, navegue a: [https://www.notodoesprogramacion.es/2022/12/guia-de-estilo-de-xaml/(abre en una nueva pestaña)](https://www.notodoesprogramacion.es/?p=942)
+Para visualizar la guía de estilo de XAML, navegue a: [https://www.notodoesprogramacion.net/2022/12/guia-de-estilo-de-xaml/(abre en una nueva pestaña)](https://www.notodoesprogramacion.es/?p=942)
